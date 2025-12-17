@@ -12,7 +12,7 @@ jobs:
         id: stepId
         run: echo "This is my first step"
       - name: step with another shell
-        id: shell step
+        id: shellStep
         shell: python
         run: print("This is my last step")
         
